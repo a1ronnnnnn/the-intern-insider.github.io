@@ -8,5 +8,11 @@ out/
 # environment variables
 .env*.local
 
+# local database
+.pglite/
+
+# tesseract language cache
+*.traineddata
+
 # misc
 .DS_Store

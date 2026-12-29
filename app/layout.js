@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Fridge Chef",
-  description: "Turn your ingredients into recipe ideas — powered by AI."
+  title: "Ledger",
+  description: "A personal monthly budget with fast transaction entry and automatic category matching."
 };
 
 export default function RootLayout({ children }) {
