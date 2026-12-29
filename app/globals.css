@@ -4,26 +4,26 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 20 14.3% 4.1%;
-    --card: 0 0% 100%;
-    --card-foreground: 20 14.3% 4.1%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 20 14.3% 4.1%;
-    --primary: 24 9.8% 10%;
-    --primary-foreground: 60 9.1% 97.8%;
-    --secondary: 60 4.8% 95.9%;
-    --secondary-foreground: 24 9.8% 10%;
-    --muted: 60 4.8% 95.9%;
-    --muted-foreground: 25 5.3% 44.7%;
-    --accent: 60 4.8% 95.9%;
-    --accent-foreground: 24 9.8% 10%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 60 9.1% 97.8%;
-    --border: 20 5.9% 90%;
-    --input: 20 5.9% 90%;
-    --ring: 20 14.3% 4.1%;
-    --radius: 0.75rem;
+    --background: 40 33% 96%;
+    --foreground: 160 20% 12%;
+    --card: 40 40% 99%;
+    --card-foreground: 160 20% 12%;
+    --popover: 40 40% 99%;
+    --popover-foreground: 160 20% 12%;
+    --primary: 162 42% 24%;
+    --primary-foreground: 40 40% 98%;
+    --secondary: 40 20% 92%;
+    --secondary-foreground: 160 20% 16%;
+    --muted: 40 18% 92%;
+    --muted-foreground: 160 8% 38%;
+    --accent: 36 70% 92%;
+    --accent-foreground: 24 40% 22%;
+    --destructive: 4 72% 46%;
+    --destructive-foreground: 40 40% 98%;
+    --border: 40 16% 84%;
+    --input: 40 16% 84%;
+    --ring: 162 42% 24%;
+    --radius: 0.9rem;
   }
 }
 
@@ -32,7 +32,10 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
     font-family: "Avenir Next", "Segoe UI", sans-serif;
+    background-image:
+      radial-gradient(circle at top left, rgba(36, 92, 74, 0.08), transparent 28%),
+      radial-gradient(circle at top right, rgba(184, 132, 62, 0.08), transparent 24%);
   }
 }
